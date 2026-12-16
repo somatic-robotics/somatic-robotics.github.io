@@ -1,6 +1,19 @@
 ---
 ---
 
+@ARTICLE{11844805,
+  abbr = {RAM},
+  author={Terrile, Silvia and Psomopoulou, Efi},
+  journal={IEEE Robotics & Automation Magazine}, 
+  title={From Research to Impact: Four Women Founders in Robotics and Automation}, 
+  year={2026},
+  volume={33},
+  number={4},
+  pages={218-220},
+  keywords={},
+  doi={10.1109/MRA.2026.3738288}}
+
+
 @ARTICLE{terrile2026femvalidatedrealtimemodellingsoft,
       abbr = {arXiv},
       title={FEM-Validated Real-Time Modelling of Soft Tactile Deformation}, 
@@ -37,23 +50,50 @@
       abstract={Robotic systems increasingly demand tactile sensing that approaches the adaptability and resolution of human skin to enable dexterous manipulation and safe interaction. OptiTac is a biomimetic tactile sensor that emulates the mechanoreceptor-to-nerve architecture of human touch by pairing each mechanical pin on a soft skin with an optical fiber acting as an artificial nerve. This design demonstrates an architectural principle for routing tactile information away from the sensing surface while preserving high spatial resolution, establishing a practical route toward distributed tactile sensing in future robotic systems. By treating tactile signals as images, simple analytical methods, rather than opaque deep-learning models, are used to infer contact location, size, and shape, providing interpretable and scalable tactile intelligence. This work demonstrates how evolutionary principles from biology can guide the development of artificial nerve systems for robots, offering a pathway toward human-like tactile perception in next-generation robotic platforms. More broadly, OptiTac establishes an artificial nerve-inspired sensing framework for interpretable robotic touch and a scalable route toward future distributed tactile systems.}
 }
 
+@INPROCEEDINGS{11696942kaichen,
+  abbr = {ICRA},
+  author={Ford, Christopher J. and Shi, Kaichen and Butcher, Laura and Lepora, Nathan F. and Psomopoulou, Efi},
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)}, 
+  title={How to Train your Tactile Model: Tactile Perception with Multi-fingered Robot Hands}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={21649-21655},
+  keywords={Image sensors;Modeling;Training;Convolutional neural networks;Vision transformers;Printing;Contacts;Tactile sensors;Hands;Testing},
+  doi={10.1109/ICRA57385.2026.11696942},
+  altmetric = {true},
+  dimensions={true},
+  arxiv={2604.00744},
+  pdf={https://arxiv.org/pdf/2604.00744},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  abstract = {Rapid deployment of new tactile sensors is essential for scalable robotic manipulation, especially in multi-fingered hands equipped with vision-based tactile sensors. However, current methods for inferring contact properties rely heavily on convolutional neural networks (CNNs), which, while effective on known sensors, require large, sensor-specific datasets. Furthermore, they require retraining for each new sensor due to differences in lens properties, illumination, and sensor wear. Here we introduce TacViT, a novel tactile perception model based on Vision Transformers, designed to generalize on new sensor data. TacViT leverages global self-attention mechanisms to extract robust features from tactile images, enabling accurate contact property inference even on previously unseen sensors. This capability significantly reduces the need for data collection and retraining, accelerating the deployment of new sensors. We evaluate TacViT on sensors for a five-fingered robot hand and demonstrate its superior generalization performance compared to CNNs. Our results highlight TacViTs potential to make tactile sensing more scalable and practical for real-world robotic applications.},
+  selected = {true},
+  }
+
 @ARTICLE{lu2026staticdynamicrepresentationstactile,
-      abbr = {arXiv},
-      title={Static and Dynamic Representations for Tactile Contact-Angle Estimation with Event-Based Sensors}, 
-      author={Yanhui Lu and Efi Psomopoulou and Benjamin Ward-Cherrier},
-      year={2026},
-      eprint={2606.03545},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2606.03545},
-      arxiv={2606.03545},
-      pdf={https://arxiv.org/pdf/2606.03545},
-      doi={10.48550/arXiv.2606.03545},
-      altmetric = {true},
-      dimensions={true},
-      html={https://arxiv.org/html/2606.03545},
-      abstract={Event-based tactile sensing offers low-latency signal acquisition for contact-rich robotic interaction. This paper investigates contact-angle estimation using event streams from an event-based tactile sensor (NeuroTac) and compares three event-derived spatial contour representations: a dynamic representation capturing recent event activity, a static representation recovering a more persistent contact state, and their combined representation. Across the evaluated motion scenarios, all representation pipelines exhibited P99 processing latency below 10 ms at all tested sampling intervals, demonstrating their potential for high-frequency event-based tactile angle estimation in robotic manipulation. The static representation consistently achieved marginally better performance than the dynamic and combined representations under scenario-specific training, yielding a mean overall MAE of 0.160° during continuous sensor rolling and a stop-phase mean MAE of 0.251° during randomly inserted motion interruptions. It also exhibited smaller performance fluctuations across speed and indentation depth variations than the other two representations.}
+  abbr = {RA-L},
+  author={Lu, Yanhui and Psomopoulou, Efi and Ward-Cherrier, Benjamin},
+  journal={IEEE Robotics and Automation Letters}, 
+  title={Static and Dynamic Representations for Tactile Contact-Angle Estimation With Event-Based Sensors}, 
+  year={2027},
+  volume={12},
+  number={1},
+  pages={526-533},
+  keywords={Contacts;Pixel;Timing;Image sensors;Estimation;Training;Event detection;Pipelines;Modeling;Windows;Force and tactile sensing;soft sensors and actuators;perception for grasping and manipulation},
+  doi={10.1109/LRA.2026.3754632},
+  eprint={2606.03545},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2606.03545},
+  arxiv={2606.03545},
+  pdf={https://arxiv.org/pdf/2606.03545},
+  altmetric = {true},
+  dimensions={true},
+  html={https://arxiv.org/html/2606.03545},
+  abstract={Event-based tactile sensing offers low-latency signal acquisition for contact-rich robotic interaction. This paper investigates contact-angle estimation using event streams from an event-based tactile sensor (NeuroTac) and compares three event-derived spatial contour representations: a dynamic representation capturing recent event activity, a static representation recovering a more persistent contact state, and their combined representation. Across the evaluated motion scenarios, all representation pipelines exhibited P99 processing latency below 10 ms at all tested sampling intervals, demonstrating their potential for high-frequency event-based tactile angle estimation in robotic manipulation. The static representation consistently achieved marginally better performance than the dynamic and combined representations under scenario-specific training, yielding a mean overall MAE of 0.160° during continuous sensor rolling and a stop-phase mean MAE of 0.251° during randomly inserted motion interruptions. It also exhibited smaller performance fluctuations across speed and indentation depth variations than the other two representations.}
 }
+
 
 @ARTICLE{tacpulse,
   abbr = {RA-L},
@@ -89,44 +129,27 @@ html={https://arxiv.org/html/2510.20390v1},
 abstract={Grasping accuracy is a critical prerequisite for precise object manipulation, often requiring careful alignment between the robot hand and object. Neural Descriptor Fields (NDF) offer a promising vision-based method to generate grasping poses that generalize across object categories. However, NDF alone can produce inaccurate poses due to imperfect camera calibration, incomplete point clouds, and object variability. Meanwhile, tactile sensing enables more precise contact, but existing approaches typically learn policies limited to simple, predefined contact geometries. In this work, we introduce NeuralTouch, a multimodal framework that integrates NDF and tactile sensing to enable accurate, generalizable grasping through gentle physical interaction. Our approach leverages NDF to implicitly represent the target contact geometry, from which a deep reinforcement learning (RL) policy is trained to refine the grasp using tactile feedback. This policy is conditioned on the neural descriptors and does not require explicit specification of contact types. We validate NeuralTouch through ablation studies in simulation and zero-shot transfer to real-world manipulation tasks--such as peg-out-in-hole and bottle lid opening--without additional fine-tuning. Results show that NeuralTouch significantly improves grasping accuracy and robustness over baseline methods, offering a general framework for precise, contact-rich robotic manipulation.},
 }
 
-@INPROCEEDINGS{kaichen,
-abbr = {ICRA},
-author={Christopher Ford and Kaichen Shi and Laura Butcher and Nathan Lepora and Efi Psomopoulou},
-booktitle={IEEE International Conference on Robotics and Automation}, 
-title={How to Train your Tactile Model: Tactile Perception with Multi-fingered Robot Hands}, 
-year={2026},
-volume={},
-number={},
-altmetric = {true},
-dimensions={true},
-pages={},
-arxiv={2604.00744},
-pdf={https://arxiv.org/pdf/2604.00744},
-archivePrefix={arXiv},
-primaryClass={cs.RO},
-abstract = {Rapid deployment of new tactile sensors is essential for scalable robotic manipulation, especially in multi-fingered hands equipped with vision-based tactile sensors. However, current methods for inferring contact properties rely heavily on convolutional neural networks (CNNs), which, while effective on known sensors, require large, sensor-specific datasets. Furthermore, they require retraining for each new sensor due to differences in lens properties, illumination, and sensor wear. Here we introduce TacViT, a novel tactile perception model based on Vision Transformers, designed to generalize on new sensor data. TacViT leverages global self-attention mechanisms to extract robust features from tactile images, enabling accurate contact property inference even on previously unseen sensors. This capability significantly reduces the need for data collection and retraining, accelerating the deployment of new sensors. We evaluate TacViT on sensors for a five-fingered robot hand and demonstrate its superior generalization performance compared to CNNs. Our results highlight TacViTs potential to make tactile sensing more scalable and practical for real-world robotic applications.},
-selected = {true},
-note={presented}
-}
 
-@INPROCEEDINGS{dhillon,
+@INPROCEEDINGS{11697200dhillon,
 abbr = {ICRA},
-author={Dhillon Merritt and Christopher Ford and Haoran Li and Malia Smith and Zhixing Chen and Efi Psomopoulou and Nathan Lepora},
-booktitle={IEEE International Conference on Robotics and Automation}, 
-title={SoftHand Model-W: A 3D-Printed, Anthropomorphic, Underactuated Robot Hand with Integrated Wrist and Carpal Tunnel}, 
-year={2026},
-volume={},
-number={},
-altmetric = {true},
-dimensions={true},
-pages={},
-arxiv={2604.00738},
-pdf={https://arxiv.org/pdf/2604.00738},
-archivePrefix={arXiv},
-abstract={This paper presents the SoftHand Model-W: a 3D-printed, underactuated, anthropomorphic robot hand based on the Pisa/IIT SoftHand, with an integrated antagonistic tendon mechanism and 2 degree-of-freedom tendon-driven wrist. These four degrees-of-acuation provide active flexion and extension to the five fingers, and active flexion/extension and radial/ulnar deviation of the palm through the wrist, while preserving the synergistic and self-adaptive features of such SoftHands. A carpal tunnel-inspired tendon routing allows remote motor placement in the forearm, reducing distal inertia and maintaining a compact form factor. The SoftHand-W is mounted on a 6-axis robot arm and tested with two reorientation tasks requiring coordination between the hand and arm's pose: cube stacking and in-plane disc rotation. Results comparing task time, arm joint travel, and configuration changes with and without wrist actuation show that adding the wrist reduces compensatory and reconfiguration movements of the arm for a quicker task-completion time. Moreover, the wrist enables pick-and-place operations that would be impossible otherwise. Overall, the SoftHand Model-W demonstrates how proximal degrees of freedom are key to achieving versatile, human-like manipulation in real world robotic applications, with a compact design enabling deployment in research and assistive settings.},
-primaryClass={cs.RO},
-note={presented}
-}
+  author={Merritt, Dhillon B. and Ford, Christopher J. and Li, Haoran and Smith, Malia and Chen, Zhixing and Psomopoulou, Efi and Lepora, Nathan F.},
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)}, 
+  title={SoftHand Model-W: A 3D-Printed, Anthropomorphic, Underactuated Robot Hand with Integrated Wrist and Carpal Tunnel}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1632-1638},
+  keywords={Wrist;Hands;Tendons;Fingers;Joints;Arm;Printing;Design methodology;Robots;Modeling},
+  doi={10.1109/ICRA57385.2026.11697200},
+  altmetric = {true},
+  dimensions={true},
+  arxiv={2604.00738},
+  pdf={https://arxiv.org/pdf/2604.00738},
+  archivePrefix={arXiv},
+  abstract={This paper presents the SoftHand Model-W: a 3D-printed, underactuated, anthropomorphic robot hand based on the Pisa/IIT SoftHand, with an integrated antagonistic tendon mechanism and 2 degree-of-freedom tendon-driven wrist. These four degrees-of-acuation provide active flexion and extension to the five fingers, and active flexion/extension and radial/ulnar deviation of the palm through the wrist, while preserving the synergistic and self-adaptive features of such SoftHands. A carpal tunnel-inspired tendon routing allows remote motor placement in the forearm, reducing distal inertia and maintaining a compact form factor. The SoftHand-W is mounted on a 6-axis robot arm and tested with two reorientation tasks requiring coordination between the hand and arm's pose: cube stacking and in-plane disc rotation. Results comparing task time, arm joint travel, and configuration changes with and without wrist actuation show that adding the wrist reduces compensatory and reconfiguration movements of the arm for a quicker task-completion time. Moreover, the wrist enables pick-and-place operations that would be impossible otherwise. Overall, the SoftHand Model-W demonstrates how proximal degrees of freedom are key to achieving versatile, human-like manipulation in real world robotic applications, with a compact design enabling deployment in research and assistive settings.},
+  primaryClass={cs.RO}
+  }
+
 
 
 @ARTICLE{11358685,

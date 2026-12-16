@@ -41,6 +41,13 @@ current:
     project: ""
     link: ""
 
+  - name: Guoda Laurinaviciute
+    role: PhD Researcher
+    image: "https://robohash.org/guoda?set=set3"
+    supervisor: 
+    project: ""
+    link: ""
+
   - name: Kaichen Shi
     role: Research Assistant
     image: "https://robohash.org/kaichen?set=set3"

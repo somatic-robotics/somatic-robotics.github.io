@@ -234,22 +234,16 @@ nav_order: 5
 <style>
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(4, 250px); /* Default: 4 columns, each 250px wide */
-  justify-content: center; /* Center the grid items horizontally */
-  gap: 20px; /* Space between grid items */
-  margin-top: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 20px;
 }
 
 .team-member {
-  text-align: center;
-  border: 1px solid #ddd;
-  padding: 15px;
-  border-radius: 10px;
-  background-color: #f9f9f9;
-  height: 200px; /* Fixed height for uniformity */
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  box-sizing: border-box;
+  min-height: 200px;
+  height: auto;
+  justify-content: flex-start;
+  gap: 8px;
 }
 
 .team-photo {
